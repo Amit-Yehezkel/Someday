@@ -304,5 +304,3 @@ Firebase is used for:
 - Experience storage
 - Shared notes storage
 - Real-time synchronization between users
-
-````
