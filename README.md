@@ -1,9 +1,5 @@
 # Someday
 
-<p align="center">
-  <img src="screenshots/login-light.png" width="320">
-</p>
-
 Someday is an iOS application that helps groups of friends, couples, and families organize experiences they want to do together.
 
 Instead of losing ideas in chat conversations, users can save them in a shared group, plan future activities, collaborate with other members in real time, receive reminders, and keep track of completed experiences.
