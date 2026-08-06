@@ -1,0 +1,102 @@
+
+/* Class = "UIButton"; configuration.title = "קטגוריה: הכול"; ObjectID = "0jE-Qb-aVc"; */
+"0jE-Qb-aVc.configuration.title" = "קטגוריה: הכול";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "0jE-Qb-aVc"; */
+"0jE-Qb-aVc.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "1WX-KU-isX"; */
+"1WX-KU-isX.text" = "Label";
+
+/* Class = "UILabel"; text = "תזכורת לפני החוויה"; ObjectID = "5o3-gw-TB4"; */
+"5o3-gw-TB4.text" = "תזכורת לפני החוויה";
+
+/* Class = "UITextField"; placeholder = "אימייל"; ObjectID = "7Uo-QU-hsL"; */
+"7Uo-QU-hsL.placeholder" = "אימייל";
+
+/* Class = "UIBarButtonItem"; title = "הוספה"; ObjectID = "9e6-gM-VkM"; */
+"9e6-gM-VkM.title" = "הוספה";
+
+/* Class = "UILabel"; text = "הערות"; ObjectID = "AkK-yv-4wf"; */
+"AkK-yv-4wf.text" = "הערות";
+
+/* Class = "UIButton"; configuration.title = "הוספת הערה"; ObjectID = "Hmh-Qs-EmU"; */
+"Hmh-Qs-EmU.configuration.title" = "הוספת הערה";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Hmh-Qs-EmU"; */
+"Hmh-Qs-EmU.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "תזכורת לתכנון"; ObjectID = "L2b-wT-KjR"; */
+"L2b-wT-KjR.text" = "תזכורת לתכנון";
+
+/* Class = "UILabel"; text = "הושלם"; ObjectID = "Lzs-rh-O1F"; */
+"Lzs-rh-O1F.text" = "הושלם";
+
+/* Class = "UITextField"; placeholder = "לדוגמה: סדנת קרמיקה"; ObjectID = "Pq0-co-fV3"; */
+"Pq0-co-fV3.placeholder" = "לדוגמה: סדנת קרמיקה";
+
+/* Class = "UILabel"; text = "שם הקבוצה"; ObjectID = "Qst-wW-A4c"; */
+"Qst-wW-A4c.text" = "שם הקבוצה";
+
+/* Class = "UINavigationItem"; title = "הקבוצות שלי"; ObjectID = "Tc2-mb-wLF"; */
+"Tc2-mb-wLF.title" = "הקבוצות שלי";
+
+/* Class = "UIButton"; configuration.title = "בחירת קטגוריה"; ObjectID = "Yhs-1j-Lgw"; */
+"Yhs-1j-Lgw.configuration.title" = "בחירת קטגוריה";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Yhs-1j-Lgw"; */
+"Yhs-1j-Lgw.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "arO-Mn-buW"; */
+"arO-Mn-buW.text" = "Label";
+
+/* Class = "UISegmentedControl"; bTA-wG-Mgf.segmentTitles[0] = "לא מתוכנן"; ObjectID = "bTA-wG-Mgf"; */
+"bTA-wG-Mgf.segmentTitles[0]" = "לא מתוכנן";
+
+/* Class = "UISegmentedControl"; bTA-wG-Mgf.segmentTitles[1] = "נקבע"; ObjectID = "bTA-wG-Mgf"; */
+"bTA-wG-Mgf.segmentTitles[1]" = "נקבע";
+
+/* Class = "UISegmentedControl"; bTA-wG-Mgf.segmentTitles[2] = "הושלם"; ObjectID = "bTA-wG-Mgf"; */
+"bTA-wG-Mgf.segmentTitles[2]" = "הושלם";
+
+/* Class = "UITextField"; placeholder = "סיסמה"; ObjectID = "cB0-6f-hlk"; */
+"cB0-6f-hlk.placeholder" = "סיסמה";
+
+/* Class = "UIButton"; configuration.title = "התחברות"; ObjectID = "d3L-Mv-Pv2"; */
+"d3L-Mv-Pv2.configuration.title" = "התחברות";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "d3L-Mv-Pv2"; */
+"d3L-Mv-Pv2.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "קטגוריה"; ObjectID = "e7J-4Z-jzg"; */
+"e7J-4Z-jzg.text" = "קטגוריה";
+
+/* Class = "UILabel"; text = "שם החוויה"; ObjectID = "ehF-fi-UYx"; */
+"ehF-fi-UYx.text" = "שם החוויה";
+
+/* Class = "UIButton"; configuration.title = "מחיקת חוויה"; ObjectID = "fKJ-rU-qig"; */
+"fKJ-rU-qig.configuration.title" = "מחיקת חוויה";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "fKJ-rU-qig"; */
+"fKJ-rU-qig.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "kW5-fH-AaP"; */
+"kW5-fH-AaP.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "יצירת חשבון חדש"; ObjectID = "mRb-D3-UaY"; */
+"mRb-D3-UaY.configuration.title" = "יצירת חשבון חדש";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "mRb-D3-UaY"; */
+"mRb-D3-UaY.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Someday"; ObjectID = "nsb-3M-5Yg"; */
+"nsb-3M-5Yg.text" = "Someday";
+
+/* Class = "UILabel"; text = "תאריך ושעת החוויה"; ObjectID = "s4C-58-7vd"; */
+"s4C-58-7vd.text" = "תאריך ושעת החוויה";
+
+/* Class = "UILabel"; text = "מספר החוויות"; ObjectID = "vag-RN-zyK"; */
+"vag-RN-zyK.text" = "מספר החוויות";
+
+/* Class = "UITextField"; placeholder = "שם תצוגה"; ObjectID = "vwg-Hr-8nZ"; */
+"vwg-Hr-8nZ.placeholder" = "שם תצוגה";

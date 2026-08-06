@@ -1,10 +1,3 @@
-//
-//  SceneDelegate.swift
-//  Someday
-//
-//  Created by Amit Yehezkel on 03/08/2026.
-//
-
 import UIKit
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
